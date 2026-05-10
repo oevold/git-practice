@@ -1,1 +1,32 @@
+@import url('https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700;9..144,800&family=Inter:wght@400;500;600;700&display=swap');
+
 @import "tailwindcss";
+
+@theme {
+  --font-sans: 'Inter', system-ui, -apple-system, sans-serif;
+  --font-display: 'Fraunces', Georgia, serif;
+
+  --color-sand-50: #fdf9f3;
+  --color-sand-100: #f8efdd;
+  --color-sand-200: #f1dfb8;
+
+  --color-coral-50: #fff4ee;
+  --color-coral-100: #ffe3d4;
+  --color-coral-500: #f97a4d;
+  --color-coral-600: #e85d2c;
+  --color-coral-700: #be4419;
+
+  --color-jade-50: #ecfaf5;
+  --color-jade-100: #c8f0e0;
+  --color-jade-500: #16a679;
+  --color-jade-700: #0e7758;
+}
+
+html {
+  background: var(--color-sand-50);
+}
+
+body {
+  font-family: var(--font-sans);
+  font-feature-settings: 'cv02', 'cv03', 'cv04', 'cv11';
+}
