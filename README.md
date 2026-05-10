@@ -8,3 +8,4 @@ Dette er testprosjektet mitt for å lære:
 
 ## Hva jeg har lært
 (Skriv inn ting du lærer her etter hvert)
+- Hvordan lage en commit i git
